@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite this computational research report and the dataset providers. This report has not been peer reviewed. Component licenses are described in LICENSE_ASSESSMENT.md."
+type: software
+title: "SurfactantML v1.0.0"
+version: "1.0.0"
+authors:
+  - &sapna
+    given-names: Sapna
+    family-names: Anam
+    orcid: "https://orcid.org/0009-0000-2861-7481"
+    email: sapnaanam46@gmail.com
+    affiliation: "Colloidal and Computational Laboratory, Government College University Faisalabad, Pakistan"
+  - &rubina
+    given-names: Rubina
+    family-names: Ghulam Akbar
+    orcid: "https://orcid.org/0009-0005-6723-0390"
+    affiliation: "Colloidal and Computational Laboratory, Government College University Faisalabad, Pakistan"
+preferred-citation:
+  type: report
+  title: "Molecular and Thermodynamic Descriptors for Surfactant Micellization and Aqueous Phase Prediction: A Chemical-Family Generalizability Study"
+  authors:
+    - *sapna
+    - *rubina
+  year: 2026
+  version: "1.0.0"
